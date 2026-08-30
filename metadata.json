@@ -1,0 +1,6 @@
+{
+  "name": "STC Pay Digital Wallet",
+  "description": "A digital wallet and payment application for secure transactions, contact money transfers, and balance management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
